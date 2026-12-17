@@ -185,6 +185,9 @@
         <item name="backgroundTint">@color/sb_surface</item>
         <item name="shapeAppearance">@style/ShapeAppearance.Basketly.TopSheet</item>
     </style>
+    <style name="Basketly.DialogIcon" parent="MaterialAlertDialog.Material3.Title.Icon">
+        <item name="tint">@color/sb_primary</item>
+    </style>
     <style name="Basketly.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
         <item name="android:textAppearance">@style/TextAppearance.Basketly.HeadlineSmall</item>
         <item name="android:textColor">@color/sb_text_primary</item>

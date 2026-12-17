@@ -116,6 +116,7 @@
         <item name="colorSurfaceContainerHigh">@color/sb_surface</item>
         <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Basketly.ExtraLarge</item>
         <item name="materialAlertDialogTitleTextStyle">@style/Basketly.DialogTitle</item>
+        <item name="materialAlertDialogTitleIconStyle">@style/Basketly.DialogIcon</item>
         <item name="buttonBarPositiveButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
         <item name="buttonBarNegativeButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
         <item name="buttonBarNeutralButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
@@ -124,6 +125,9 @@
     <style name="ThemeOverlay.Basketly.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
         <item name="bottomSheetStyle">@style/Widget.Basketly.BottomSheet</item>
         <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="enableEdgeToEdge">true</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">@bool/light_system_bars</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 </resources>

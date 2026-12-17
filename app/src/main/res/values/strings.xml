@@ -92,6 +92,46 @@
     <string name="item_added">%s added to your basket</string>
     <string name="action_undo">Undo</string>
 
+    <!-- Meal planner -->
+    <string name="meals_overline">This week</string>
+    <string name="meals_hero_title">What\'s cooking?</string>
+    <string name="meals_week_range">%1$s – %2$s</string>
+    <string name="meals_progress">%1$d of %2$d meals planned</string>
+    <string name="meals_progress_hint">Plan ahead and your shopping list writes itself.</string>
+    <string name="meals_progress_percent">%d%%</string>
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="meal_not_planned">Tap to add</string>
+    <string name="meals_section_week">Your week</string>
+    <string name="meals_clear_week">Clear week</string>
+    <string name="meals_clear_title">Clear the whole week?</string>
+    <string name="meals_clear_message">All planned breakfasts, lunches and dinners will be removed.</string>
+    <string name="meals_clear_confirm">Clear</string>
+    <string name="meals_cleared">Week cleared</string>
+    <string name="today">Today</string>
+    <string name="cd_edit_day">Edit meals for %s</string>
+    <string name="meals_empty_title">No meals planned yet</string>
+    <string name="meals_empty_message">Tap any day to plan breakfast, lunch and dinner. We will keep your week tidy.</string>
+    <string name="meals_empty_action">Plan today</string>
+    <string name="sheet_title">Plan %s</string>
+    <string name="sheet_quick_ideas">Quick ideas</string>
+    <string name="sheet_clear_day">Clear day</string>
+    <string name="sheet_save">Save meals</string>
+    <string name="sheet_saved">%s is all planned</string>
+    <string name="sheet_saved_partial">Meals for %s saved</string>
+    <string name="sheet_day_cleared">%s cleared</string>
+    <string-array name="meal_ideas">
+        <item>Oatmeal bowl</item>
+        <item>Avocado toast</item>
+        <item>Greek salad</item>
+        <item>Veggie stir-fry</item>
+        <item>Grilled salmon</item>
+        <item>Tomato pasta</item>
+        <item>Chicken wrap</item>
+        <item>Berry smoothie</item>
+    </string-array>
+
     <!-- Empty states -->
     <string name="empty_category_title">This aisle is empty</string>
     <string name="empty_category_message">Tap “Add item” to put something in your basket.</string>
