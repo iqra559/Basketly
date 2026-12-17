@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A saved recipe: pastel picture tile, name and quick facts. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/recipe_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/screen_padding"
+    android:layout_marginTop="6dp"
+    android:layout_marginEnd="@dimen/screen_padding"
+    android:layout_marginBottom="6dp"
+    app:cardCornerRadius="@dimen/radius_xlarge"
+    app:cardElevation="1.5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_1_5">
+
+        <FrameLayout
+            android:id="@+id/recipe_tile"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:background="@drawable/bg_rounded_medium"
+            android:clipChildren="true"
+            tools:backgroundTint="@color/cat_fruits_bg">
+
+            <ImageView
+                android:id="@+id/recipe_decor"
+                android:layout_width="78dp"
+                android:layout_height="78dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="-22dp"
+                android:layout_marginBottom="-22dp"
+                android:alpha="0.22"
+                android:importantForAccessibility="no"
+                android:rotation="-18"
+                tools:src="@drawable/ic_cat_fruits"
+                tools:tint="@color/cat_fruits_fg" />
+
+            <ImageView
+                android:id="@+id/recipe_icon"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                tools:src="@drawable/ic_cat_fruits"
+                tools:tint="@color/cat_fruits_fg" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_2"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/recipe_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAllCaps="true"
+                android:textAppearance="@style/TextAppearance.Basketly.Overline"
+                tools:text="Fruits"
+                tools:textColor="@color/cat_fruits_fg" />
+
+            <TextView
+                android:id="@+id/recipe_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textAppearance="@style/TextAppearance.Basketly.TitleMedium"
+                android:textColor="@color/sb_text_primary"
+                tools:text="Berry Yogurt Parfait" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_timer"
+                    app:tint="@color/sb_primary" />
+
+                <TextView
+                    android:id="@+id/recipe_minutes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:textAppearance="@style/TextAppearance.Basketly.LabelMedium"
+                    android:textColor="@color/sb_text_secondary"
+                    tools:text="5 min" />
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginStart="@dimen/space_1_5"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_fire"
+                    app:tint="@color/sb_primary" />
+
+                <TextView
+                    android:id="@+id/recipe_calories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:textAppearance="@style/TextAppearance.Basketly.LabelMedium"
+                    android:textColor="@color/sb_text_secondary"
+                    tools:text="260 kcal" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/recipe_ingredients"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TextAppearance.Basketly.BodySmall"
+                android:textColor="@color/sb_text_secondary"
+                tools:text="4 ingredients" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/recipe_favorite"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="top"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_heart_filled"
+            app:tint="@color/sb_error" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

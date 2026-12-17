@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fav_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sb_background"
+    android:clipToPadding="false"
+    android:paddingBottom="120dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/hero_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_header_gradient"
+            app:layout_constraintBottom_toBottomOf="@id/hero_anchor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Big soft heart drawn into the hero -->
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="-8dp"
+            android:layout_marginEnd="-28dp"
+            android:alpha="0.14"
+            android:importantForAccessibility="no"
+            android:rotation="-14"
+            android:src="@drawable/ic_heart_filled"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/white" />
+
+        <TextView
+            android:id="@+id/hero_overline"
+            style="@style/Basketly.Text.HeroOverline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_1"
+            android:text="@string/fav_overline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/hero_title"
+            style="@style/Basketly.Text.HeroTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:text="@string/fav_hero_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hero_overline" />
+
+        <TextView
+            android:id="@+id/hero_subtitle"
+            style="@style/Basketly.Text.HeroSubtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginEnd="@dimen/screen_padding"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hero_title"
+            tools:text="12 things you love · swipe to remove" />
+
+        <!-- Filter: a segmented control floating over the hero edge -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/filter_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_3"
+            android:layout_marginEnd="@dimen/screen_padding"
+            app:cardCornerRadius="@dimen/radius_xlarge"
+            app:cardElevation="@dimen/elevation_raised"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hero_subtitle">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/fav_filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:paddingStart="@dimen/space_1"
+                android:paddingTop="@dimen/space_half"
+                android:paddingEnd="@dimen/space_1"
+                android:paddingBottom="@dimen/space_half"
+                app:checkedChip="@id/filter_all"
+                app:chipSpacingHorizontal="@dimen/space_1"
+                app:selectionRequired="true"
+                app:singleLine="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filter_all"
+                    style="@style/Widget.Basketly.Chip.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/fav_filter_all" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filter_items"
+                    style="@style/Widget.Basketly.Chip.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/fav_filter_items"
+                    app:chipIcon="@drawable/ic_basket"
+                    app:chipIconSize="16dp"
+                    app:chipIconTint="@color/segment_text" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filter_recipes"
+                    style="@style/Widget.Basketly.Chip.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/fav_filter_recipes"
+                    app:chipIcon="@drawable/ic_restaurant"
+                    app:chipIconSize="16dp"
+                    app:chipIconTint="@color/segment_text" />
+            </com.google.android.material.chip.ChipGroup>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Space
+            android:id="@+id/hero_anchor"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/filter_card" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/fav_list"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1"
+            android:layoutAnimation="@anim/layout_fall_down"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/filter_card"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_fav_recipe" />
+
+        <include
+            android:id="@+id/fav_empty"
+            layout="@layout/view_empty_state"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/filter_card" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

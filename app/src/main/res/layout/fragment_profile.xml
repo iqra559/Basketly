@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/profile_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sb_background"
+    android:clipToPadding="false"
+    android:paddingBottom="120dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/hero_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_header_gradient"
+            app:layout_constraintBottom_toBottomOf="@id/hero_anchor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Circular avatar: white ring + sunrise gradient + initials -->
+        <FrameLayout
+            android:id="@+id/avatar_ring"
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+            android:layout_marginTop="@dimen/space_2"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="@color/white"
+            android:elevation="6dp"
+            android:contentDescription="@string/cd_avatar"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <FrameLayout
+                android:layout_width="94dp"
+                android:layout_height="94dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_sunrise_circle">
+
+                <TextView
+                    android:id="@+id/avatar_initials"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="AM"
+                    android:textAppearance="@style/TextAppearance.Basketly.HeadlineLarge"
+                    android:textColor="@color/white"
+                    tools:ignore="HardcodedText" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/profile_name"
+            style="@style/Basketly.Text.HeroTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:text="@string/profile_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/avatar_ring" />
+
+        <TextView
+            android:id="@+id/profile_email"
+            style="@style/Basketly.Text.HeroSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/profile_email"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/profile_name" />
+
+        <TextView
+            android:id="@+id/profile_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_1_5"
+            android:background="@drawable/bg_glass_pill"
+            android:paddingStart="14dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="4dp"
+            android:text="@string/profile_badge"
+            android:textAppearance="@style/TextAppearance.Basketly.LabelMedium"
+            android:textColor="@color/sb_hero_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/profile_email" />
+
+        <!-- Stats float over the hero edge -->
+        <LinearLayout
+            android:id="@+id/stats_row"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_3"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/profile_badge">
+
+            <include
+                android:id="@+id/stat_bought"
+                layout="@layout/item_stat_card" />
+
+            <include
+                android:id="@+id/stat_meals"
+                layout="@layout/item_stat_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_1_5"
+                android:layout_marginEnd="@dimen/space_1_5"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/stat_favs"
+                layout="@layout/item_stat_card" />
+        </LinearLayout>
+
+        <Space
+            android:id="@+id/hero_anchor"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/stats_row" />
+
+        <TextView
+            android:id="@+id/settings_title"
+            style="@style/Basketly.Text.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_3"
+            android:text="@string/section_settings"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/stats_row" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/settings_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_1_5"
+            android:layout_marginEnd="@dimen/screen_padding"
+            app:cardCornerRadius="@dimen/radius_xlarge"
+            app:cardElevation="@dimen/elevation_card"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/settings_title">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <include
+                    android:id="@+id/row_dark"
+                    layout="@layout/item_setting_row" />
+
+                <include
+                    android:id="@+id/row_notifications"
+                    layout="@layout/item_setting_row" />
+
+                <include
+                    android:id="@+id/row_language"
+                    layout="@layout/item_setting_row" />
+
+                <include
+                    android:id="@+id/row_about"
+                    layout="@layout/item_setting_row" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/logout_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="@dimen/space_2"
+            android:layout_marginEnd="@dimen/screen_padding"
+            app:cardCornerRadius="@dimen/radius_xlarge"
+            app:cardElevation="@dimen/elevation_card"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/settings_card">
+
+            <include
+                android:id="@+id/row_logout"
+                layout="@layout/item_setting_row" />
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>
