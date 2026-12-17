@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark mode: warm espresso browns with glowing orange accents. -->
+<resources>
+    <color name="sb_background">@color/espresso_dark</color>
+    <color name="sb_surface">@color/espresso_surface</color>
+    <color name="sb_surface_variant">@color/espresso_surface_high</color>
+    <color name="sb_text_primary">@color/cream_text</color>
+    <color name="sb_text_secondary">@color/cream_text_muted</color>
+    <color name="sb_outline">@color/mocha_outline</color>
+    <color name="sb_primary">@color/sunrise_orange_light</color>
+    <color name="sb_on_primary">#FF3A1400</color>
+    <color name="sb_primary_container">#FF5C2A10</color>
+    <color name="sb_on_primary_container">#FFFFDBC8</color>
+    <color name="sb_secondary">#FFFFB896</color>
+    <color name="sb_secondary_container">#FF4E3022</color>
+    <color name="sb_on_secondary_container">#FFFFDCCB</color>
+    <color name="sb_accent">#FFFFCB5C</color>
+    <color name="sb_accent_container">#FF4D3A10</color>
+    <color name="sb_on_accent_container">#FFFFE7A8</color>
+    <color name="sb_error">#FFFF8A7A</color>
+    <color name="sb_success">#FF8BCB7E</color>
+    <color name="sb_shadow">#99000000</color>
+    <color name="sb_nav_indicator">#FF5C2A10</color>
+    <color name="sb_today_stroke">@color/sunrise_orange_light</color>
+    <color name="sb_hero_text">#FFFFF6EE</color>
+    <color name="sb_hero_text_muted">#CCFFF6EE</color>
+    <color name="sb_glass">#26FFFFFF</color>
+    <color name="sb_surface_lowest">#FF160E0A</color>
+    <color name="sb_surface_low">#FF231812</color>
+    <color name="sb_surface_container">#FF2A1D16</color>
+    <color name="sb_surface_high">#FF33241B</color>
+    <color name="sb_surface_highest">#FF3D2C22</color>
+    <color name="sb_header_start">#FF7A3314</color>
+    <color name="sb_header_center">#FF5E2A15</color>
+    <color name="sb_header_end">#FF432418</color>
+
+    <!-- Category colors: deep, muted versions of the light pastels -->
+    <color name="cat_vegetables_bg">#FF2C3524</color>
+    <color name="cat_vegetables_fg">#FFA9D58A</color>
+    <color name="cat_vegetables_bubble">#FF3A4630</color>
+
+    <color name="cat_fruits_bg">#FF3D2620</color>
+    <color name="cat_fruits_fg">#FFFF9F8A</color>
+    <color name="cat_fruits_bubble">#FF4F322A</color>
+
+    <color name="cat_dairy_bg">#FF3A3120</color>
+    <color name="cat_dairy_fg">#FFFFD678</color>
+    <color name="cat_dairy_bubble">#FF4A3F29</color>
+
+    <color name="cat_bakery_bg">#FF382A1E</color>
+    <color name="cat_bakery_fg">#FFE9B98C</color>
+    <color name="cat_bakery_bubble">#FF493628</color>
+
+    <color name="cat_meat_bg">#FF3B2228</color>
+    <color name="cat_meat_fg">#FFFF9AA8</color>
+    <color name="cat_meat_bubble">#FF4D2D34</color>
+
+    <color name="cat_beverages_bg">#FF3D2A19</color>
+    <color name="cat_beverages_fg">#FFFFB674</color>
+    <color name="cat_beverages_bubble">#FF4F3621</color>
+
+    <color name="meal_breakfast">#FFFFCB5C</color>
+    <color name="meal_lunch">#FFFF9A5C</color>
+    <color name="meal_dinner">#FFD9A0C0</color>
+</resources>

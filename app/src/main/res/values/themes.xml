@@ -1,9 +1,117 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base application theme: Material 3 DayNight. Light/dark colors come from the
+         semantic sb_* colors, which are overridden in values-night/colors.xml. -->
     <style name="Base.Theme.Basketly" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Color roles -->
+        <item name="colorPrimary">@color/sb_primary</item>
+        <item name="colorOnPrimary">@color/sb_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sb_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sb_on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/sunrise_orange_light</item>
+        <item name="colorSecondary">@color/sb_secondary</item>
+        <item name="colorOnSecondary">@color/sb_on_primary</item>
+        <item name="colorSecondaryContainer">@color/sb_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/sb_on_secondary_container</item>
+        <item name="colorTertiary">@color/sb_accent</item>
+        <item name="colorOnTertiary">@color/deep_cocoa</item>
+        <item name="colorTertiaryContainer">@color/sb_accent_container</item>
+        <item name="colorOnTertiaryContainer">@color/sb_on_accent_container</item>
+        <item name="colorError">@color/sb_error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/sb_background</item>
+        <item name="colorOnBackground">@color/sb_text_primary</item>
+        <item name="colorSurface">@color/sb_surface</item>
+        <item name="colorOnSurface">@color/sb_text_primary</item>
+        <item name="colorSurfaceVariant">@color/sb_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/sb_text_secondary</item>
+        <item name="colorSurfaceContainerLowest">@color/sb_surface_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/sb_surface_low</item>
+        <item name="colorSurfaceContainer">@color/sb_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/sb_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/sb_surface_highest</item>
+        <item name="colorOutline">@color/sb_outline</item>
+        <item name="colorOutlineVariant">@color/sb_outline</item>
+        <item name="android:textColorPrimary">@color/sb_text_primary</item>
+        <item name="android:textColorSecondary">@color/sb_text_secondary</item>
+
+        <!-- Typography (Poppins) -->
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="fontFamily">@font/poppins_regular</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Basketly.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Basketly.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Basketly.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Basketly.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Basketly.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Basketly.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Basketly.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Basketly.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Basketly.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Basketly.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Basketly.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Basketly.LabelSmall</item>
+
+        <!-- Shapes: 12 / 16 / 20 / 24dp rounded corners -->
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Basketly.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Basketly.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Basketly.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.Basketly.ExtraLarge</item>
+
+        <!-- Component defaults -->
+        <item name="materialCardViewStyle">@style/Widget.Basketly.Card</item>
+        <item name="toolbarStyle">@style/Widget.Basketly.Toolbar</item>
+        <item name="bottomNavigationStyle">@style/Widget.Basketly.BottomNavigation</item>
+        <item name="textInputStyle">@style/Widget.Basketly.TextInputLayout</item>
+        <item name="extendedFloatingActionButtonStyle">@style/Widget.Basketly.ExtendedFab</item>
+        <item name="floatingActionButtonStyle">@style/Widget.Basketly.Fab</item>
+        <item name="materialButtonStyle">@style/Widget.Basketly.Button</item>
+        <item name="chipStyle">@style/Widget.Basketly.Chip</item>
+        <item name="materialSwitchStyle">@style/Widget.Basketly.Switch</item>
+        <item name="snackbarStyle">@style/Widget.Basketly.Snackbar</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Basketly.MaterialAlertDialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Basketly.BottomSheetDialog</item>
+        <item name="popupMenuStyle">@style/Widget.Basketly.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.Basketly.PopupMenu.Overflow</item>
+        <item name="checkboxStyle">@style/Widget.Basketly.CheckBox</item>
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/sb_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActivityTransitions">true</item>
     </style>
 
     <style name="Theme.Basketly" parent="Base.Theme.Basketly" />
+
+    <!-- Splash: sunrise gradient window so there is no white flash before the animation. -->
+    <style name="Theme.Basketly.Splash" parent="Theme.Basketly">
+        <item name="android:windowBackground">@drawable/bg_sunrise_gradient</item>
+    </style>
+
+    <!-- Toolbar overlay: white title + icons on the warm header gradient. -->
+    <style name="ThemeOverlay.Basketly.Toolbar" parent="ThemeOverlay.Material3.Dark.ActionBar">
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorControlNormal">@color/white</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.Basketly.PopupMenu.Overflow</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <style name="ThemeOverlay.Basketly.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/sb_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/sb_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Basketly.ExtraLarge</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Basketly.DialogTitle</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Basketly.Button.DialogText</item>
+    </style>
+
+    <style name="ThemeOverlay.Basketly.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Basketly.BottomSheet</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
 </resources>

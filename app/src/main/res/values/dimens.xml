@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 8dp spacing grid + shape and elevation tokens. -->
+<resources>
+    <dimen name="space_half">4dp</dimen>
+    <dimen name="space_1">8dp</dimen>
+    <dimen name="space_1_5">12dp</dimen>
+    <dimen name="space_2">16dp</dimen>
+    <dimen name="space_3">24dp</dimen>
+    <dimen name="space_4">32dp</dimen>
+    <dimen name="space_5">40dp</dimen>
+    <dimen name="space_6">48dp</dimen>
+    <dimen name="space_8">64dp</dimen>
+
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="fab_bottom_space">96dp</dimen>
+
+    <dimen name="radius_small">12dp</dimen>
+    <dimen name="radius_medium">16dp</dimen>
+    <dimen name="radius_large">20dp</dimen>
+    <dimen name="radius_xlarge">24dp</dimen>
+    <dimen name="radius_hero">32dp</dimen>
+
+    <dimen name="elevation_card">3dp</dimen>
+    <dimen name="elevation_raised">8dp</dimen>
+
+    <dimen name="icon_small">20dp</dimen>
+    <dimen name="icon_medium">24dp</dimen>
+    <dimen name="icon_bubble">48dp</dimen>
+    <dimen name="icon_bubble_large">56dp</dimen>
+    <dimen name="avatar_size">96dp</dimen>
+
+    <dimen name="category_card_height">156dp</dimen>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft, warm-tinted shadows (shadow colors need API 28+). -->
+    <style name="Widget.Basketly.Card" parent="Base.Widget.Basketly.Card">
+        <item name="android:outlineSpotShadowColor">@color/sb_shadow</item>
+        <item name="android:outlineAmbientShadowColor">@color/sb_shadow</item>
+    </style>
+</resources>

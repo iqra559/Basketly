@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Basketly logo: a woven basket with a fresh leaf, and a sun rising behind it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Sun rays -->
+    <path
+        android:pathData="M32.3,42L25.4,38M44,30.3L40,23.4M60,26L60,18M76,30.3L80,23.4M87.7,42L94.6,38"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFC23D"
+        android:strokeLineCap="round" />
+
+    <!-- Sun -->
+    <path android:pathData="M36,58a24,24 0,1 1,48 0a24,24 0,1 1,-48 0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="60"
+                android:endY="82"
+                android:startX="60"
+                android:startY="34"
+                android:type="linear">
+                <item android:color="#FFFFD86B" android:offset="0" />
+                <item android:color="#FFFF9A3D" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Handle -->
+    <path
+        android:pathData="M36,66C36,40 84,40 84,66"
+        android:strokeWidth="6"
+        android:strokeColor="#FFC44C14"
+        android:strokeLineCap="round" />
+
+    <!-- Fresh leaves peeking out of the basket -->
+    <path
+        android:fillColor="#FF4E9A4A"
+        android:pathData="M42,64c-9,-2.5 -14,-9.5 -13.5,-19c9,0.5 15,8 13.5,19z" />
+    <path
+        android:fillColor="#FF6DBA5C"
+        android:pathData="M79,64c5.5,-4 8.5,-10 7.5,-17c-7,2 -10.5,9 -7.5,17z" />
+    <path
+        android:pathData="M40.5,61.5C37.5,56.5 34.5,52 31.5,48M80.5,61C81.5,56.5 83,52.5 85,49.5"
+        android:strokeWidth="1.4"
+        android:strokeColor="#FFCDEBB8"
+        android:strokeLineCap="round" />
+
+    <!-- Basket body -->
+    <path android:pathData="M29,72H91L84.5,99a6,6 0,0 1,-5.8 4.6H41.3a6,6 0,0 1,-5.8 -4.6z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="60"
+                android:endY="104"
+                android:startX="60"
+                android:startY="72"
+                android:type="linear">
+                <item android:color="#FFFF8A4C" android:offset="0" />
+                <item android:color="#FFE85A22" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Weave -->
+    <path
+        android:pathData="M46,77L48,98M60,77V98M74,77L72,98M35,87H85"
+        android:strokeWidth="3.2"
+        android:strokeAlpha="0.85"
+        android:strokeColor="#FFFFE4D3"
+        android:strokeLineCap="round" />
+
+    <!-- Rim -->
+    <path
+        android:fillColor="#FFC44C14"
+        android:pathData="M29,62H91a5,5 0,0 1,0 10H29a5,5 0,0 1,0 -10z" />
+</vector>

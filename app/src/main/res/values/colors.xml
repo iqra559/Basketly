@@ -1,5 +1,105 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    "Sunrise Basket" palette.
+    Raw brand colors are named after what they look like.
+    Semantic colors (sb_*) are what layouts use; they have night overrides in values-night/colors.xml.
+-->
 <resources>
-    <color name="black">#FF000000</color>
+
+    <!-- ========== Raw brand palette ========== -->
+    <color name="sunrise_orange">#FFF26B2E</color>         <!-- primary -->
+    <color name="sunrise_orange_deep">#FFC44C14</color>    <!-- pressed / text on peach -->
+    <color name="sunrise_orange_light">#FFFF9A5C</color>   <!-- primary in dark mode -->
+    <color name="soft_peach">#FFFFC9A8</color>             <!-- secondary -->
+    <color name="soft_peach_light">#FFFFE4D3</color>
+    <color name="golden_yellow">#FFFFC23D</color>          <!-- accent -->
+    <color name="golden_yellow_light">#FFFFE7A8</color>
+    <color name="sunrise_yellow_soft">#FFFFE29A</color>    <!-- gradient end -->
+    <color name="cream">#FFFFF8F0</color>                  <!-- light background -->
+    <color name="cream_warm">#FFFFF1E4</color>
+    <color name="off_white">#FFFFFCF8</color>              <!-- light card surface -->
+    <color name="deep_cocoa">#FF3B2418</color>             <!-- light text -->
+    <color name="cocoa_muted">#FF7A5A48</color>            <!-- light secondary text -->
+    <color name="latte_outline">#FFEBD8C9</color>
+    <color name="espresso_dark">#FF1C130E</color>          <!-- dark background -->
+    <color name="espresso_surface">#FF2A1D16</color>       <!-- dark surface -->
+    <color name="espresso_surface_high">#FF38271E</color>
+    <color name="cream_text">#FFF8E9DC</color>             <!-- dark text -->
+    <color name="cream_text_muted">#FFCDB3A1</color>
+    <color name="mocha_outline">#FF54392B</color>
+    <color name="tomato_red">#FFD9473A</color>
+    <color name="leaf_green">#FF4E9A4A</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Sunrise gradient stops -->
+    <color name="gradient_sunrise_start">#FFF26B2E</color>
+    <color name="gradient_sunrise_center">#FFFFA77A</color>
+    <color name="gradient_sunrise_end">#FFFFE29A</color>
+
+    <!-- ========== Semantic colors (light) ========== -->
+    <color name="sb_background">@color/cream</color>
+    <color name="sb_surface">@color/off_white</color>
+    <color name="sb_surface_variant">@color/cream_warm</color>
+    <color name="sb_text_primary">@color/deep_cocoa</color>
+    <color name="sb_text_secondary">@color/cocoa_muted</color>
+    <color name="sb_outline">@color/latte_outline</color>
+    <color name="sb_primary">@color/sunrise_orange</color>
+    <color name="sb_on_primary">@color/white</color>
+    <color name="sb_primary_container">@color/soft_peach_light</color>
+    <color name="sb_on_primary_container">#FF5A2208</color>
+    <color name="sb_secondary">#FFE5895F</color>
+    <color name="sb_secondary_container">@color/soft_peach</color>
+    <color name="sb_on_secondary_container">#FF4A2414</color>
+    <color name="sb_accent">@color/golden_yellow</color>
+    <color name="sb_accent_container">@color/golden_yellow_light</color>
+    <color name="sb_on_accent_container">#FF4D3500</color>
+    <color name="sb_error">@color/tomato_red</color>
+    <color name="sb_success">@color/leaf_green</color>
+    <color name="sb_shadow">#40C44C14</color>
+    <color name="sb_scrim">#66000000</color>
+    <color name="sb_nav_indicator">@color/soft_peach</color>
+    <color name="sb_today_stroke">@color/sunrise_orange</color>
+    <color name="sb_hero_text">@color/white</color>
+    <color name="sb_hero_text_muted">#E6FFFFFF</color>
+    <color name="sb_glass">#33FFFFFF</color>
+    <color name="sb_surface_lowest">#FFFFFFFF</color>
+    <color name="sb_surface_low">#FFFFFCF8</color>
+    <color name="sb_surface_container">#FFFFF5EC</color>
+    <color name="sb_surface_high">#FFFFEFE2</color>
+    <color name="sb_surface_highest">#FFFCE7D7</color>
+    <!-- Header gradient (behind toolbar + hero areas) -->
+    <color name="sb_header_start">#FFF26B2E</color>
+    <color name="sb_header_center">#FFFF8F55</color>
+    <color name="sb_header_end">#FFFFB27A</color>
+
+    <!-- ========== Category pastels (card background / icon tint / icon bubble) ========== -->
+    <color name="cat_vegetables_bg">#FFE3F0D3</color>
+    <color name="cat_vegetables_fg">#FF4C7A2E</color>
+    <color name="cat_vegetables_bubble">#FFF3F9EB</color>
+
+    <color name="cat_fruits_bg">#FFFFDCD2</color>
+    <color name="cat_fruits_fg">#FFC2412D</color>
+    <color name="cat_fruits_bubble">#FFFFF0EB</color>
+
+    <color name="cat_dairy_bg">#FFFFF1C9</color>
+    <color name="cat_dairy_fg">#FF9A6B00</color>
+    <color name="cat_dairy_bubble">#FFFFF9E6</color>
+
+    <color name="cat_bakery_bg">#FFF5E0C8</color>
+    <color name="cat_bakery_fg">#FF94572A</color>
+    <color name="cat_bakery_bubble">#FFFBF1E6</color>
+
+    <color name="cat_meat_bg">#FFFAD5D8</color>
+    <color name="cat_meat_fg">#FFB2394A</color>
+    <color name="cat_meat_bubble">#FFFDEDEF</color>
+
+    <color name="cat_beverages_bg">#FFFFE0BF</color>
+    <color name="cat_beverages_fg">#FFC75F12</color>
+    <color name="cat_beverages_bubble">#FFFFF1E2</color>
+
+    <!-- Meal slot accents -->
+    <color name="meal_breakfast">#FFFFB938</color>
+    <color name="meal_lunch">#FFF26B2E</color>
+    <color name="meal_dinner">#FF8A4B6E</color>
 </resources>

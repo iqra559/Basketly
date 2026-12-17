@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========== Shapes ========== -->
+    <style name="ShapeAppearance.Basketly.Small" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.Basketly.Medium" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.Basketly.Large" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeAppearance.Basketly.ExtraLarge" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+    <style name="ShapeAppearance.Basketly.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="ShapeAppearance.Basketly.TopSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- ========== Cards (soft warm shadow on API 28+, see values-v28) ========== -->
+    <style name="Base.Widget.Basketly.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/sb_surface</item>
+        <item name="cardElevation">@dimen/elevation_card</item>
+        <item name="cardCornerRadius">@dimen/radius_large</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="rippleColor">@color/ripple_warm</item>
+        <item name="cardForegroundColor">@android:color/transparent</item>
+    </style>
+    <style name="Widget.Basketly.Card" parent="Base.Widget.Basketly.Card" />
+
+    <!-- Flat outlined card for secondary content -->
+    <style name="Widget.Basketly.Card.Outlined" parent="Widget.Basketly.Card">
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/sb_outline</item>
+    </style>
+
+    <!-- ========== Toolbar ========== -->
+    <style name="Widget.Basketly.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.Basketly.ToolbarTitle</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.Basketly.BodySmall</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/sb_hero_text_muted</item>
+    </style>
+
+    <!-- ========== Bottom navigation (floating dock) ========== -->
+    <style name="Widget.Basketly.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="elevation">0dp</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.Basketly.LabelMedium</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.Basketly.LabelMedium</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Basketly.NavIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemRippleColor">@color/ripple_warm</item>
+    </style>
+    <style name="Widget.Basketly.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/sb_nav_indicator</item>
+    </style>
+
+    <!-- ========== Inputs ========== -->
+    <style name="Widget.Basketly.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_medium</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="hintTextColor">@color/sb_primary</item>
+        <item name="startIconTint">@color/sb_primary</item>
+        <item name="boxBackgroundColor">@color/sb_surface_low</item>
+    </style>
+    <style name="Widget.Basketly.TextInputLayout.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_medium</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_medium</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="hintTextColor">@color/sb_primary</item>
+        <item name="startIconTint">@color/sb_primary</item>
+        <item name="boxBackgroundColor">@color/sb_surface_low</item>
+    </style>
+
+    <!-- ========== Buttons / FAB ========== -->
+    <style name="Widget.Basketly.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Medium</item>
+    </style>
+    <style name="Widget.Basketly.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Medium</item>
+    </style>
+    <style name="Widget.Basketly.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+    </style>
+    <style name="Widget.Basketly.Button.DialogText" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+    </style>
+    <style name="Widget.Basketly.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Medium</item>
+        <item name="strokeColor">@color/sb_outline</item>
+    </style>
+    <style name="Widget.Basketly.Button.Glass" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">40dp</item>
+        <item name="backgroundTint">@color/sb_glass</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+        <item name="rippleColor">@color/sb_glass</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelMedium</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Circle</item>
+    </style>
+    <style name="Widget.Basketly.ExtendedFab" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Primary">
+        <item name="backgroundTint">@color/sb_primary</item>
+        <item name="android:textColor">@color/sb_on_primary</item>
+        <item name="iconTint">@color/sb_on_primary</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Basketly.Large</item>
+        <item name="rippleColor">@color/sb_glass</item>
+    </style>
+    <style name="Widget.Basketly.Fab" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/sb_primary</item>
+        <item name="tint">@color/sb_on_primary</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Basketly.Large</item>
+    </style>
+
+    <!-- ========== Chips, switches, checkbox ========== -->
+    <style name="Widget.Basketly.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_background</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/sb_outline</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelLarge</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Circle</item>
+        <item name="checkedIconTint">@color/sb_on_primary</item>
+        <item name="chipMinHeight">40dp</item>
+    </style>
+    <style name="Widget.Basketly.Chip.Suggestion" parent="Widget.Material3.Chip.Suggestion">
+        <item name="chipBackgroundColor">@color/sb_surface_high</item>
+        <item name="android:textColor">@color/sb_text_primary</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.LabelMedium</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Circle</item>
+    </style>
+    <style name="Widget.Basketly.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/switch_track</item>
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackDecorationTint">@color/switch_track_decoration</item>
+    </style>
+    <style name="Widget.Basketly.CheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/checkbox_tint</item>
+    </style>
+
+    <!-- ========== Popup menus ========== -->
+    <style name="Widget.Basketly.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+        <item name="android:popupElevation">8dp</item>
+    </style>
+    <style name="Widget.Basketly.PopupMenu.Overflow" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+        <item name="android:popupElevation">8dp</item>
+    </style>
+
+    <!-- ========== Bottom sheet / dialog / snackbar ========== -->
+    <style name="Widget.Basketly.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/sb_surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.TopSheet</item>
+    </style>
+    <style name="Basketly.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.HeadlineSmall</item>
+        <item name="android:textColor">@color/sb_text_primary</item>
+    </style>
+    <style name="Widget.Basketly.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.Basketly.Medium</item>
+        <item name="android:layout_margin">16dp</item>
+    </style>
+
+    <!-- ========== Reusable text styles ========== -->
+    <style name="Basketly.Text.SectionTitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.TitleLarge</item>
+        <item name="android:textColor">@color/sb_text_primary</item>
+    </style>
+    <style name="Basketly.Text.SectionSubtitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.BodyMedium</item>
+        <item name="android:textColor">@color/sb_text_secondary</item>
+    </style>
+    <style name="Basketly.Text.HeroTitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.HeadlineLarge</item>
+        <item name="android:textColor">@color/sb_hero_text</item>
+    </style>
+    <style name="Basketly.Text.HeroSubtitle" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.BodyMedium</item>
+        <item name="android:textColor">@color/sb_hero_text_muted</item>
+    </style>
+    <style name="Basketly.Text.HeroOverline" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.Overline</item>
+        <item name="android:textColor">@color/sb_hero_text_muted</item>
+    </style>
+</resources>
