@@ -36,8 +36,10 @@
         <item name="android:textColorSecondary">@color/sb_text_secondary</item>
 
         <!-- Typography (Poppins) -->
-        <item name="android:fontFamily">@font/poppins_regular</item>
-        <item name="fontFamily">@font/poppins_regular</item>
+        <!-- Default font comes from the TextView style, NOT android:fontFamily on the theme:
+             a theme-level fontFamily would override every textAppearance (and lose bold weights). -->
+        <item name="android:textViewStyle">@style/Widget.Basketly.TextView</item>
+        <item name="elevationOverlayEnabled">false</item>
         <item name="textAppearanceDisplaySmall">@style/TextAppearance.Basketly.DisplaySmall</item>
         <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Basketly.HeadlineLarge</item>
         <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Basketly.HeadlineMedium</item>

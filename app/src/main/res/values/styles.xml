@@ -194,6 +194,12 @@
         <item name="android:layout_margin">16dp</item>
     </style>
 
+    <!-- Default for every plain TextView -->
+    <style name="Widget.Basketly.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Basketly.BodyMedium</item>
+        <item name="android:textColor">@color/sb_text_primary</item>
+    </style>
+
     <!-- ========== Reusable text styles ========== -->
     <style name="Basketly.Text.SectionTitle" parent="">
         <item name="android:textAppearance">@style/TextAppearance.Basketly.TitleLarge</item>

@@ -1,0 +1,9 @@
+<resources>
+    <!-- Android 12+ always shows a system splash first: keep it a plain warm color with no icon,
+         so it blends into our own animated sunrise splash. -->
+    <style name="Theme.Basketly.Splash" parent="Theme.Basketly">
+        <item name="android:windowBackground">@drawable/bg_sunrise_gradient</item>
+        <item name="android:windowSplashScreenBackground">@color/gradient_sunrise_center</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_empty_icon</item>
+    </style>
+</resources>
