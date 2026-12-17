@@ -8,7 +8,9 @@
         <item name="colorOnPrimary">@color/sb_on_primary</item>
         <item name="colorPrimaryContainer">@color/sb_primary_container</item>
         <item name="colorOnPrimaryContainer">@color/sb_on_primary_container</item>
-        <item name="colorPrimaryInverse">@color/sunrise_orange_light</item>
+        <item name="colorPrimaryInverse">@color/sb_inverse_primary</item>
+        <item name="colorSurfaceInverse">@color/sb_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/sb_inverse_on_surface</item>
         <item name="colorSecondary">@color/sb_secondary</item>
         <item name="colorOnSecondary">@color/sb_on_primary</item>
         <item name="colorSecondaryContainer">@color/sb_secondary_container</item>
@@ -99,6 +101,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="actionOverflowMenuStyle">@style/Widget.Basketly.PopupMenu.Overflow</item>
         <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <!-- Toolbar overlay for light (pastel) headers: dark cocoa icons, cream in dark mode. -->
+    <style name="ThemeOverlay.Basketly.Toolbar.OnLight" parent="ThemeOverlay.Material3.ActionBar">
+        <item name="colorOnSurface">@color/sb_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/sb_text_primary</item>
+        <item name="colorControlNormal">@color/sb_text_primary</item>
+        <item name="android:textColorPrimary">@color/sb_text_primary</item>
     </style>
 
     <style name="ThemeOverlay.Basketly.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">

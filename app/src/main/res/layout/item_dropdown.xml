@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingStart="@dimen/space_2"
+    android:paddingTop="@dimen/space_1_5"
+    android:paddingEnd="@dimen/space_2"
+    android:paddingBottom="@dimen/space_1_5"
+    android:textAppearance="@style/TextAppearance.Basketly.BodyLarge"
+    android:textColor="@color/sb_text_primary" />

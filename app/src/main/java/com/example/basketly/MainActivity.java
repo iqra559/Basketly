@@ -1,5 +1,6 @@
 package com.example.basketly;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
@@ -34,6 +35,8 @@ import com.google.android.material.snackbar.Snackbar;
 public class MainActivity extends AppCompatActivity {
 
     private static final String KEY_TAB = "current_tab";
+    /** Optional int extra: bottom-nav item id to open, e.g. R.id.nav_profile. */
+    public static final String EXTRA_OPEN_TAB = "open_tab";
 
     private MaterialToolbar toolbar;
     private TextView toolbarSubtitle;
@@ -41,7 +44,7 @@ public class MainActivity extends AppCompatActivity {
     private MaterialCardView bottomNavCard;
     @IdRes
     private int currentTab = R.id.nav_grocery;
-    private boolean badgeAttached;
+    private BadgeDrawable badge;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -68,7 +71,9 @@ public class MainActivity extends AppCompatActivity {
         });
 
         if (savedInstanceState == null) {
-            showTab(R.id.nav_grocery, false);
+            int requested = getIntent().getIntExtra(EXTRA_OPEN_TAB, R.id.nav_grocery);
+            showTab(requested, false);
+            bottomNav.getMenu().findItem(requested).setChecked(true);
         } else {
             currentTab = savedInstanceState.getInt(KEY_TAB, R.id.nav_grocery);
             updateSubtitle(currentTab);
@@ -86,6 +91,13 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+    }
+
+    @Override
+    protected void onNewIntent(@NonNull Intent intent) {
+        super.onNewIntent(intent);
+        int requested = intent.getIntExtra(EXTRA_OPEN_TAB, 0);
+        if (requested != 0) bottomNav.setSelectedItemId(requested);
     }
 
     /** Lets fragments switch tabs (e.g. "Plan a meal" buttons). */
@@ -135,15 +147,16 @@ public class MainActivity extends AppCompatActivity {
         return true;
     }
 
+    /** Re-attached every time the menu is rebuilt (tabs add their own menu items). */
     @OptIn(markerClass = ExperimentalBadgeUtils.class)
     private void attachNotificationBadge() {
-        if (badgeAttached || toolbar.getMenu().findItem(R.id.action_notifications) == null) return;
-        BadgeDrawable badge = BadgeDrawable.create(this);
+        if (toolbar.getMenu().findItem(R.id.action_notifications) == null) return;
+        if (badge != null) BadgeUtils.detachBadgeDrawable(badge, toolbar, R.id.action_notifications);
+        badge = BadgeDrawable.create(this);
         badge.setNumber(3);
         badge.setBackgroundColor(ContextCompat.getColor(this, R.color.golden_yellow));
         badge.setBadgeTextColor(ContextCompat.getColor(this, R.color.deep_cocoa));
         BadgeUtils.attachBadgeDrawable(badge, toolbar, R.id.action_notifications);
-        badgeAttached = true;
     }
 
     @Override

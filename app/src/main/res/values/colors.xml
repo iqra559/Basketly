@@ -63,6 +63,9 @@
     <color name="sb_hero_text">@color/white</color>
     <color name="sb_hero_text_muted">#E6FFFFFF</color>
     <color name="sb_glass">#33FFFFFF</color>
+    <color name="sb_inverse_surface">#FF3B2418</color>
+    <color name="sb_inverse_on_surface">#FFFFF1E4</color>
+    <color name="sb_inverse_primary">#FFFFC23D</color>
     <color name="sb_surface_lowest">#FFFFFFFF</color>
     <color name="sb_surface_low">#FFFFFCF8</color>
     <color name="sb_surface_container">#FFFFF5EC</color>

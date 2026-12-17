@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Category tile: pastel card, icon bubble, item-count pill and a large faded icon in the corner. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/category_card"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/category_card_height"
+    android:layout_margin="@dimen/space_1"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="@dimen/radius_xlarge"
+    app:cardElevation="0dp"
+    tools:cardBackgroundColor="@color/cat_vegetables_bg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:padding="@dimen/space_2">
+
+        <!-- Decorative oversized icon bleeding out of the corner -->
+        <ImageView
+            android:id="@+id/category_decor"
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:alpha="0.13"
+            android:importantForAccessibility="no"
+            android:rotation="-14"
+            android:translationX="34dp"
+            android:translationY="30dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:src="@drawable/ic_cat_vegetables"
+            tools:tint="@color/cat_vegetables_fg" />
+
+        <FrameLayout
+            android:id="@+id/category_icon_bubble"
+            android:layout_width="@dimen/icon_bubble"
+            android:layout_height="@dimen/icon_bubble"
+            android:background="@drawable/bg_rounded_medium"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:backgroundTint="@color/cat_vegetables_bubble">
+
+            <ImageView
+                android:id="@+id/category_icon"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/cd_category_icon"
+                tools:src="@drawable/ic_cat_vegetables"
+                tools:tint="@color/cat_vegetables_fg" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/category_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_pill"
+            android:paddingStart="10dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="3dp"
+            android:textAppearance="@style/TextAppearance.Basketly.LabelMedium"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:backgroundTint="@color/cat_vegetables_bubble"
+            tools:text="6 items"
+            tools:textColor="@color/cat_vegetables_fg" />
+
+        <TextView
+            android:id="@+id/category_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Basketly.TitleMedium"
+            android:textColor="@color/sb_text_primary"
+            android:textSize="17sp"
+            app:layout_constraintBottom_toTopOf="@id/category_tagline"
+            app:layout_constraintEnd_toStartOf="@id/category_arrow"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Vegetables" />
+
+        <TextView
+            android:id="@+id/category_tagline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Basketly.BodySmall"
+            android:textColor="@color/sb_text_secondary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/category_arrow"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Fresh and green" />
+
+        <FrameLayout
+            android:id="@+id/category_arrow"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_circle"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:backgroundTint="@color/cat_vegetables_fg">
+
+            <ImageView
+                android:id="@+id/category_arrow_icon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_arrow_forward"
+                tools:tint="@color/cat_vegetables_bg" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -3,13 +3,20 @@ package com.example.basketly.util;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
+import android.content.res.ColorStateList;
 import android.os.Build;
 import android.util.TypedValue;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.animation.DecelerateInterpolator;
+import android.view.animation.OvershootInterpolator;
 
 import androidx.annotation.AnimRes;
+import androidx.annotation.ColorInt;
 import androidx.core.app.ActivityOptionsCompat;
+import androidx.core.view.MenuItemCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -36,10 +43,18 @@ public final class UiUtils {
      * starts with a warm gradient header; navigation bar icons follow light/dark mode.
      */
     public static void setupEdgeToEdge(Activity activity) {
+        setupEdgeToEdge(activity, false);
+    }
+
+    /**
+     * @param darkStatusIcons true for screens whose top area is a light pastel (dark icons are used
+     *                        in light mode only; dark mode always keeps light icons).
+     */
+    public static void setupEdgeToEdge(Activity activity, boolean darkStatusIcons) {
         WindowCompat.enableEdgeToEdge(activity.getWindow());
         WindowInsetsControllerCompat controller =
                 WindowCompat.getInsetsController(activity.getWindow(), activity.getWindow().getDecorView());
-        controller.setAppearanceLightStatusBars(false);
+        controller.setAppearanceLightStatusBars(darkStatusIcons && !ThemeManager.isDarkActive(activity));
         controller.setAppearanceLightNavigationBars(!ThemeManager.isDarkActive(activity));
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             // No grey scrim behind 3-button navigation; our screens already handle insets.
@@ -79,6 +94,25 @@ public final class UiUtils {
             v.setLayoutParams(p);
             return insets;
         });
+    }
+
+    /** Gives every icon in a toolbar menu the same tint. */
+    public static void tintMenu(Menu menu, @ColorInt int color) {
+        ColorStateList tint = ColorStateList.valueOf(color);
+        for (int i = 0; i < menu.size(); i++) {
+            MenuItem item = menu.getItem(i);
+            if (item.getIcon() != null) MenuItemCompat.setIconTintList(item, tint);
+        }
+    }
+
+    /** A playful "pop" used on hearts and checkmarks. */
+    public static void pop(View view) {
+        view.animate().cancel();
+        view.animate().scaleX(1.3f).scaleY(1.3f).setDuration(110)
+                .setInterpolator(new DecelerateInterpolator())
+                .withEndAction(() -> view.animate().scaleX(1f).scaleY(1f).setDuration(260)
+                        .setInterpolator(new OvershootInterpolator(3f)).start())
+                .start();
     }
 
     /** Opens a screen with a soft slide-in from the right. */
