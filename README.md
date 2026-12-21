@@ -29,7 +29,7 @@ Basketly is a native Android app for managing your grocery list, planning weekly
 
 ## Getting Started
 
-1. Clone the repo: `git clone https://github.com/fypirh/Basketly.git`
+1. Clone the repo: `git clone https://github.com/iqra559/Basketly.git`
 2. Open it in Android Studio.
 3. Let Gradle sync, then run on an emulator or device (Android 7.0+).
 
